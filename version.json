@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
-  "release_date": "21/12/2026",
-  "download_url": "https://github.com/CongThanh024/EasyMixTest-Updates/releases/download/v2.0.0/EasyMixTest_Setup_v2.0.0.exe",
-  "sha256": "9da8bdb66b7cdfb5f00659939603b6e72b0bcdb4c648b8988cbc2993ee3c95b3",
-  "changelog": "- Phiên bản chính thức Easy Mix Test v2.0.0.\n- Tích hợp bản quyền Online, tự động cập nhật và Kho 10 bài EQM.\n- Tặng kèm thư mục mẫu phiếu trả lời trắc nghiệm - tự luận (PNG)."
+  "version": "2.1.0",
+  "release_date": "23/12/2026",
+  "download_url": "https://github.com/CongThanh024/EasyMixTest-Updates/releases/download/v2.1.0/EasyMixTest_Setup_v2.1.0.exe",
+  "sha256": "2b7d75124a9552401cd4f7934d5b90c7735eede4441431f0040d1cbd2e844387",
+  "changelog": "- Phiên bản chính thức Easy Mix Test v2.1.0.\n- Tích hợp bản quyền Online, tự động cập nhật và Kho 10 bài EQM.\n- Tặng kèm thư mục mẫu phiếu trả lời trắc nghiệm - tự luận (PNG)."
 }

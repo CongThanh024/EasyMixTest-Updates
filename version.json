@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "release_date": "23/12/2026",
-  "download_url": "https://github.com/CongThanh024/EasyMixTest-Updates/releases/download/v2.1.0/EasyMixTest_Setup_v2.1.0.exe",
-  "sha256": "2b7d75124a9552401cd4f7934d5b90c7735eede4441431f0040d1cbd2e844387",
-  "changelog": "- Phiên bản chính thức Easy Mix Test v2.1.0.\n- Tích hợp bản quyền Online, tự động cập nhật và Kho 10 bài EQM.\n- Tặng kèm thư mục mẫu phiếu trả lời trắc nghiệm - tự luận (PNG)."
+  "version": "2.1.1",
+  "release_date": "29/12/2026",
+  "download_url": "https://github.com/CongThanh024/EasyMixTest-Updates/releases/download/v2.1.1/EasyMixTest_Setup_v2.1.1.exe",
+  "sha256": "3925d522bee5123f6c622418713e6f5faea00985e8ac5b334efef6de4d460939",
+  "changelog": "- Cập nhật trọn bộ kho phiếu chuẩn EQM & EMT mới nhất (Mẫu 1 -> Mẫu 8, 1b/7b + Tự luận, mặt sau TL).\n- Thêm menu chọn phiếu mẫu trực tiếp; tự động nạp bản 1b/7b <-> 1c/7c full trang theo tùy chọn Tiêu đề.\n- Tối ưu chiều cao phiếu tự luận trang 1 áp sát chân trang (+1 dòng viết) và sửa thẳng cột Phần II Mẫu 6."
 }

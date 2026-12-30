@@ -2,6 +2,6 @@
   "version": "2.1.2",
   "release_date": "30/12/2026",
   "download_url": "https://github.com/CongThanh024/EasyMixTest-Updates/releases/download/v2.1.2/EasyMixTest_Setup_v2.1.2.exe",
-  "sha256": "fabc0b634eadee4e9f3278de20b46b166add7ebe7f7a3763854c16b38b30096d",
+  "sha256": "11e9e8a3f1c1ece5fc2a25a6083fc34b9d34e396eb3de8938a2fb7fbd716a067",
   "changelog": "- Tự động dọn sạch các file phiếu cũ khi cập nhật, đồng bộ đủ 13 mẫu phiếu chuẩn EQM & EMT mới nhất.\n- Tối ưu hiển thị và lề đáy cho các mẫu phiếu tự luận (1b/1c, 7b/7c) và sửa chuẩn cột Phần II Mẫu 6."
 }
